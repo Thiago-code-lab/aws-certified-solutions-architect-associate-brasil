@@ -24,12 +24,12 @@ AI-powered study plans • Flashcards • Practice Exams • Progress Tracking
 </p>
 
 <p align="center">
-  <strong> Entre na lista de espera da CloudStudy e receba acesso antecipado à plataforma.</strong>
+  <strong>A plataforma CloudStudy está no ar. Comece grátis, com trilhas, simulados e flashcards em português.</strong>
 </p>
 
 <p align="center">
   <a href="https://www.cloudstudy.com.br/">
-    <img src="https://img.shields.io/badge/ENTRAR_NA_WAITLIST-CloudStudy-2563EB?style=for-the-badge&logo=amazonaws&logoColor=white" />
+    <img src="https://img.shields.io/badge/COMECE_GR%C3%81TIS-CloudStudy-2563EB?style=for-the-badge&logo=amazonaws&logoColor=white" />
   </a>
 
 <div align="center">
